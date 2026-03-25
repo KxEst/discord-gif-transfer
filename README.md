@@ -21,7 +21,7 @@
 
 1. **Clone** this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/discord-gif-transfer.git
+   git clone https://github.com/KxEst/discord-gif-transfer/.git
    ```
 
 2. Open your browser's extension page:
